@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Clicker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <div class="score-container">
+      <span id="score">0</span>
+      <span class="label">Очков</span>
+    </div>
+
+    <button id="click-btn" class="main-btn">Клик!</button>
+
+    <div class="upgrades">
+      <button id="buy-autoclicker" class="upgrade-btn">
+        <span>Купить авто-клик (+1/сек)</span>
+        <span id="autoclicker-cost">Цена: 10</span>
+      </button>
+    </div>
+
+    <div class="stats">
+      Авто-кликеров: <span id="autoclicker-count">0</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

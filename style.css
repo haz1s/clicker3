@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  /* Отключаем выделение текста и синюю рамку при быстрых тапах */
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #121214;
+  color: #e1e1e6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.card {
+  background: #1e1e22;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 100%;
+  max-width: 340px;
+}
+
+.score-container {
+  margin-bottom: 1.5rem;
+}
+
+#score {
+  display: block;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #00e676;
+}
+
+.label {
+  font-size: 0.9rem;
+  color: #a0a0a0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.main-btn {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: #00e676;
+  color: #121214;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.05s ease, background-color 0.2s;
+  margin-bottom: 1.2rem;
+  touch-action: manipulation; /* Убирает задержку 300мс на телефонах */
+}
+
+.main-btn:active {
+  transform: scale(0.95);
+}
+
+.main-btn:hover {
+  background-color: #00c853;
+}
+
+.upgrades {
+  margin-bottom: 1.2rem;
+}
+
+.upgrade-btn {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background-color: #2a2a30;
+  color: #e1e1e6;
+  border: 1px solid #3a3a42;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s, opacity 0.2s;
+  touch-action: manipulation;
+}
+
+.upgrade-btn:hover:not(:disabled) {
+  background-color: #32323a;
+}
+
+.upgrade-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.stats {
+  font-size: 0.85rem;
+  color: #888;
+}
